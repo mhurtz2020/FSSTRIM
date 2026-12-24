@@ -1,0 +1,2 @@
+# FSSTRIM
+fstrim for andriod
