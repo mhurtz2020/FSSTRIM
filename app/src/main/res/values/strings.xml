@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name" translatable="false">mFSTRIM</string>
+
+    <string name="permission_title">One-time setup</string>
+    <string name="permission_message">mFSTRIM needs permission to change a system setting. With USB debugging on, run this command from a computer:</string>
+    <string name="permission_command" translatable="false">adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+    <string name="permission_hint">If the command is refused, look in Developer options for a second switch such as “USB debugging (Security settings)”.</string>
+    <string name="permission_waiting">Waiting for permission</string>
+    <string name="copy_command">Copy command</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="grant_root">Grant with root</string>
+    <string name="root_failed">Root access was unavailable or denied</string>
+
+    <string name="section_interval">Trim at startup</string>
+    <string name="interval_explainer">When your device starts up, Android trims storage if the last trim is older than this. Android also trims by itself while idle and charging.</string>
+    <string name="interval_default">System default</string>
+    <string name="interval_default_detail">Usually three days</string>
+    <string name="interval_never">Never at startup</string>
+    <string name="interval_every_boot">Every startup</string>
+    <string name="interval_every_boot_detail">May make each startup slower</string>
+    <string name="interval_1_day">After 1 day</string>
+    <string name="interval_2_days">After 2 days</string>
+    <string name="interval_3_days">After 3 days</string>
+    <string name="interval_7_days">After 1 week</string>
+    <string name="interval_30_days">After 30 days</string>
+    <string name="interval_custom">Custom</string>
+    <string name="interval_custom_detail">%1$d ms, set outside this app</string>
+    <string name="write_failed">Android refused the change</string>
+
+    <string name="section_about">About</string>
+    <string name="developer_title">Developer</string>
+    <string name="developer_name" translatable="false">Tyler Nijmeh</string>
+    <string name="developer_url" translatable="false">https://github.com/tytydraco</string>
+    <string name="source_title">Source code</string>
+    <string name="source_summary">View the original project on GitHub</string>
+    <string name="source_url" translatable="false">https://github.com/tytydraco/mFSTRIM</string>
+    <string name="contact_title">Contact</string>
+    <string name="contact_summary">Email the developer</string>
+    <string name="contact_url" translatable="false">mailto:tylernij@gmail.com</string>
+    <string name="licenses_title">Licenses</string>
+    <string name="licenses_summary">Open source software used in this app</string>
+    <string name="licenses_body">mFSTRIM is available under the BSD 2-Clause License.\n\nIt uses AndroidX, Jetpack Compose, Kotlin and kotlinx.coroutines, which are available under the Apache License 2.0.</string>
+    <string name="licenses_apache_url" translatable="false">https://www.apache.org/licenses/LICENSE-2.0</string>
+    <string name="view_apache">View Apache License</string>
+    <string name="close">Close</string>
+    <string name="open_failed">No app can open this link</string>
+</resources>
